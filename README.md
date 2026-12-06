@@ -3,6 +3,7 @@
 This template repository makes it easy for enterprise and organization owners to get started with Copilot custom agents by providing:
 * The basic file structure necessary for custom agents
 * An example agent profile in the `agents` directory
+* An `instructions` directory with reusable rules (frontend, backend, code quality) that agents follow. Agents stay generic and detect the repo's stack themselves.
 
 > [!NOTE]
 > The example agent profile is commented out, so you can use this template repository without unintentionally making a custom agent available to your team.
